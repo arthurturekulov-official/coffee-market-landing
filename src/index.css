@@ -1,0 +1,16 @@
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --orange-primary: #FF902A;
+  --dark-brown: #2F2105;
+  --cream-light: #F9D9AA;
+}
+
+body {
+  
+}
