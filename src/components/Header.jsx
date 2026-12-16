@@ -24,12 +24,12 @@ const Header = () => {
 
         <div className="right-wrap">
           <div className="search-bar">
-            <img src={Search} alt="magnifier" />
+            <Search size={40}/>
             <input type="text" placeholder="Американо"/>
           </div>
 
           <button>
-            <img src={ShoppingCart} alt="cart" />
+            <ShoppingCart size={40}/>
           </button>
         </div>
 
