@@ -6,11 +6,14 @@
 }
 
 :root {
-  --orange-primary: #FF902A;
+  --orange-primary: #FF902B;
   --dark-brown: #2F2105;
-  --cream-light: #F9D9AA;
+  --cream-dark: #F9D9AA;
+  --cream-light: #F6EBDA;
+
 }
 
 body {
-  
+  background-color: var(--cream-light);
+  margin: 74px 113px;
 }

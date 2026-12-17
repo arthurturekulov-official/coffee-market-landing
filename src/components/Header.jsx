@@ -1,5 +1,6 @@
 import LogoCoffee from "../assets/Logo.svg"
 import {Search, ShoppingCart} from "lucide-react"
+import "./Header.css"
 
 const Header = () => {
   return (
@@ -24,12 +25,12 @@ const Header = () => {
 
         <div className="right-wrap">
           <div className="search-bar">
-            <Search size={40}/>
+            <Search size={19}/>
             <input type="text" placeholder="Американо"/>
           </div>
 
-          <button>
-            <ShoppingCart size={40}/>
+          <button className="button-cart">
+            <ShoppingCart size={32}/>
           </button>
         </div>
 
