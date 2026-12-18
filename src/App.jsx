@@ -1,6 +1,7 @@
 import { React, useState } from "react";
 import Header from "./components/Header";
 import HeroSection from "./components/Hero";
+import PopularSection from "./components/PopularSection";
 
 function App () {
   return (
@@ -8,6 +9,7 @@ function App () {
       <Header/>
       <main>
         <HeroSection/>
+        <PopularSection/>
       </main>
     </>
   )

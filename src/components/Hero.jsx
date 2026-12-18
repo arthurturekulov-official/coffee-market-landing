@@ -1,10 +1,15 @@
-import "./Hero.css"
 import coffeeBeans from "../assets/bg_img_hero.svg"
+import imgHero from "../assets/img-hero.png"
 import {ShoppingCart} from "lucide-react"
+
+import "./Hero.css"
 
 const HeroSection = () => {
   return (
     <>
+      <div className="img-hero">
+        <img src={imgHero} alt="img-hero-decor" />
+      </div>
        <div className="bg-img-coffee-beans">
           <img src={coffeeBeans} alt="coffee-beans" />
        </div>

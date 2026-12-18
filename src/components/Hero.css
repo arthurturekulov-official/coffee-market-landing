@@ -9,12 +9,27 @@
 
 .bg-img-coffee-beans img {
   position: absolute;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
   top: 0;
   right: 0;
-  pointer-events: none;
   z-index: 1;
   width: 600px;
   height: 394px;
+}
+
+.img-hero img {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  top: 192px;
+  right: 192px;
+  width: 527px;
+  z-index: 2;
 }
 
 .order-btns {

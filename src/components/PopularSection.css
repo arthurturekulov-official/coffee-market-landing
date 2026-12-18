@@ -1,0 +1,61 @@
+section {
+  margin-top: 143px;
+}
+
+.popular-section {
+  position: relative;
+  padding: 64px 0 96px;
+}
+
+.popular-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.popular-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 32px;
+}
+
+.drink-card__rating {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 3px solid rgba(255, 255, 255, 0.55);
+  background-clip: padding-box;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--dark-brown, #1d1d1d);
+  box-shadow: 0 4px 12px rgba(29, 29, 29, 0.12);
+  pointer-events: none;
+  user-select: none;
+}
+
+.drink-card {
+  position: relative;
+  z-index: 2;
+  border: 6px solid rgba(255, 255, 255, 0.55);
+  background: #fff;
+  background-clip: padding-box;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(29, 29, 29, 0.08);
+}
+
+.drink-card__media {
+  position: relative;
+}
+
+.drink-card__media img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+}

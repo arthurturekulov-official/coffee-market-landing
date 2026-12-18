@@ -9,6 +9,10 @@ header nav {
 
 .logo-header img {
   display: block; 
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
 }
 
 nav ul {
