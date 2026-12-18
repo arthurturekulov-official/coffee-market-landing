@@ -59,3 +59,63 @@ section {
   width: 100%;
   border-radius: 12px;
 }
+
+.drink-card__top {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 19px;
+  font-weight: 800;
+  font-size: 24px;
+}
+
+.drink-card__bottom {
+  display: flex;
+  margin-top: 16px;
+}
+
+.drink-card__temps {
+  display: flex;
+  gap: 36px;
+}
+
+.temp-btn {
+  cursor: pointer;
+  border: 2px solid #FFD28F;
+  background-color: transparent;
+  border-radius: 8px;
+  color: #FFD28F;
+  font-size: 16px;
+  font-weight: 800;
+  padding: 4px 12px;
+}
+
+.temp-btn:focus {
+  border: 2px solid var(--orange-primary);
+  background-color: transparent;
+  color: var(--orange-primary);
+}
+
+.cart-btn {
+  cursor: pointer;
+  border: none;
+  background-color: var(--orange-primary);
+  border-radius: 64px;
+  padding: 8px 9px;
+  color: #fff;
+  margin-left: auto;
+}
+
+.popular-backdrop {
+  position: absolute;
+  left: 50%;
+  bottom: 42px;
+  width: min(1560px, calc(100% - 32px));
+  height: 330px;
+  background-color: #f4d8ab;
+  border-radius: 28px;
+  transform: translateX(-50%) rotate(-1.5deg);
+  transform-origin: center;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+}

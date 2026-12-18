@@ -36,7 +36,7 @@ const PopularSection = () => {
 
                 <div className="drink-card__bottom">
                   <div className="drink-card__temps">
-                    <button type="button" className="temp-btn is-active">Hot</button>
+                    <button type="button" className="temp-btn">Hot</button>
                     <button type="button" className="temp-btn">Cold</button>
                   </div>
 
@@ -48,6 +48,8 @@ const PopularSection = () => {
             </article>
         ))}
       </div>
+
+      <div className="popular-backdrop" aria-hidden="true" />
     </section>
   )
 }
